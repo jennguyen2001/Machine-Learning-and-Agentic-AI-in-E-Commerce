@@ -1,1 +1,2 @@
-# E-Commerce Customer Segmentation
+# Machine Learning and Agentic AI in E-Commerce
+
